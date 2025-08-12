@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .gradient-animation{
+            background: linear-gradient(300deg, #0B0F19 , #0F2027, #2C5364,#113F67,#273F4F,#1B3C53,#222831);
+            background-size: 180% 180%;
+            animation: text 1s ease-in;
+        }
+
+
+        @keyframes text {
+        
+            0%{
+                background-position: 0% 50%;
+            }
+
+            50%{
+                background-position: 100% 50% ;
+            }
+
+            100%{
+                background-position: 100% 50%;
+            }
+        
+
+        }
+
+        .container{
+            color: #0d6efd;
+            /* position: relative; */
+        }
+
+        .fw-bold{
+            /* font-weight: bolder; */
+            color: transparent;
+            background: linear-gradient(#8B5CF6 50%,#A855F7 20%,#EC4899 120%,#F97316 120%,#F59E0B,#F87171);
+            -webkit-background-clip: text;
+             
+        }
+
+        .image{
+            height: 50%;
+            width: 100%;
+        }
+
+        .img1{
+            width: 50%;
+            height: 20%;
+            margin-left: 25%;
+        }
+
+        .back{
+            background-color: white;
+        }
+
+        .move-it{
+            height: 45%;
+            width: 100%;
+        }
+
+        .infor{
+            color: aliceblue;
+        }
+
+        .nav > li{
+            color: #0d6efd;
+        }
+
+        /* .d-flex{
+            position: fixed;
+            top: 0%;
+        } */
+
+        /* .text{
+            background: linear-gradient(#8B5CF6,#A855F7);
+        } */
+
+    </style>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+</head>
+<body>
+    <section class="gradient-animation">
+        <header class="d-flex flex-wrap justify-content-center py-3 mb-4 border-bottom"> 
+            
+            </a> 
+            <ul class="nav nav-pills"> 
+                <li class="nav-item">
+                    <a href="#" class="nav-link active" aria-current="page">Home</a>
+                </li> 
+                <li class="nav-item"><a href="#features"></a><a href="#features " class="nav-link" >Features</a></a>
+                </li> 
+                <li class="nav-item"><a href="#info" class="nav-link">Info</a></li> 
+                <li class="nav-item"><a href="#" class="nav-link">About</a></li> </ul> 
+            </header>
+    <div class="gradient-animation">
+        <div class="container col-xxl-8 px-4 py-5"> 
+            <div class="row flex-lg-row-reverse align-items-center g-5 py-5"> 
+                <div class="col-10 col-sm-8 col-lg-6"> <img src="someone.jpg" class="d-block mx-lg-auto img-fluid" alt="Bootstrap Themes" width="700" height="500" loading="lazy"> 
+                </div> 
+                <div class="col-lg-6"> 
+                    <h1 class="display-5 fw-bold lh-1 mb-3" >Just For Fun</h1>
+                    <p class="lead">I am web developer ready to do new designs and explore new things</p> 
+                    <div class="d-grid gap-2 d-md-flex justify-content-md-start"> 
+                      <div >
+       
+                    </div> 
+                </div> 
+            </div> 
+        </div>
+      </div>  
+      <section id="features">
+      <div >
+        <h2 style="text-align: center;color: transparent;
+            background: linear-gradient(#8B5CF6 50%,#A855F7 20%,#EC4899 120%,#F97316 120%,#F59E0B,#F87171);
+            -webkit-background-clip: text; font-weight: bolder;" >Features</h2>
+    </div>
+   </section>
+    <div class="back">   
+          
+        
+        <div id="carouselExampleDark" class="carousel carousel-dark slide">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="2" aria-label="Slide 3"></button>
+  </div>
+  <div class="carousel-inner">
+    <div class="carousel-item active" data-bs-interval="10000">
+        <a href="./10.3 Mondrian Project/index.html">
+      <img src="mondrian.jpg" class="image img1" alt="...">
+      </a>
+    </div>
+    
+    <div class="carousel-item" data-bs-interval="1000">
+       <a href="./11.3 TinDog Project/index.html"> 
+      <img src="tingdog.png" class="image" >
+      </a>
+    </div>
+    <div class="carousel-item" >
+        <a href="./11.2 Bootstrap Components/index.html">
+      <img src="move-it.png" class="move-it">
+      </a>
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleDark" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleDark" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+</div>
+<div class="px-4 py-5 my-5 text-center" id="info"> 
+    <img class="d-block mx-auto mb-4" src="mypic.jpg" alt="" width="200" height="200" style="border-radius: 50%;"> 
+    <div>
+    <h3 class="display-5 fw-bold  infor" style="color: transparent;
+            background: linear-gradient(#8B5CF6 50%,#A855F7 20%,#EC4899 120%,#F97316 120%,#F59E0B,#F87171);
+            -webkit-background-clip: text;">Intro about me</h3> </div>
+    <div class="col-lg-6 mx-auto"> <p class="lead mb-4" style="color: #0d6efd;">I am a B.tech Graduate Passionate about Learning</p> 
+        <div class="d-grid gap-2 d-sm-flex justify-content-sm-center"> 
+             </div> 
+            </div> 
+        </div>
+
+        <h2 style="text-align: center;color: transparent;
+            background: linear-gradient(#8B5CF6 50%,#A855F7 20%,#EC4899 120%,#F97316 120%,#F59E0B,#F87171);
+            -webkit-background-clip: text;font-weight: bolder;">About</h2>
+
+        <footer class="row row-cols-1 row-cols-sm-2 row-cols-md-5 py-5 my-5 border-top" style="color: #0d6efd;"> 
+            <div class="col mb-3"> 
+                <a href="/" class="d-flex align-items-center mb-3 link-body-emphasis text-decoration-none" aria-label="Bootstrap"> 
+                    <svg class="bi me-2" width="40" height="32" aria-hidden="true"><use xlink:href="#bootstrap"></use></svg> 
+                </a> 
+                <p class="text" style="color: #0d6efd;">© 2025</p> 
+            </div> 
+            <div class="col mb-3"></div> 
+            <div class="col mb-3"> 
+                <h5 style="color: transparent;
+            background: linear-gradient(#8B5CF6 50%,#A855F7 20%,#EC4899 120%,#F97316 120%,#F59E0B,#F87171);
+            -webkit-background-clip: text;font-weight: bolder;">Section</h5> 
+                <ul class="nav flex-column" style="color: #0d6efd;"> 
+                    <li class="nav-item mb-2" style="color: #0d6efd;"><a href="#" class="nav-link p-0 ">Home</a></li> 
+                    <li class="nav-item mb-2"><a href="#features" class="nav-link p-0 ">Features</a></li> 
+                    <li class="nav-item mb-2"><a href="#info" class="nav-link p-0 ">Info</a></li> 
+                    
+                    <li class="nav-item mb-2"><a href="#" class="nav-link p-0 ">About</a></li> 
+                </ul> 
+            </div> 
+            <div class="col mb-3"> 
+                <h5 style="color: transparent;
+            background: linear-gradient(#8B5CF6 50%,#A855F7 20%,#EC4899 120%,#F97316 120%,#F59E0B,#F87171);
+            -webkit-background-clip: text;font-weight: bolder;">Section</h5> 
+                <ul class="nav flex-column"> 
+                    <li class="nav-item mb-2">
+                        <a href="#" class="nav-link p-0 ">Home</a></li> 
+                        <li class="nav-item mb-2">
+                            <a href="#features" class="nav-link p-0 ">Features</a></li> 
+                            <li class="nav-item mb-2"><a href="#info" class="nav-link p-0 ">Info</a></li> 
+                            
+                            <li class="nav-item mb-2"><a href="#" class="nav-link p-0 ">About</a></li> 
+                        </ul> 
+                    </div> 
+                    <div class="col mb-3"> 
+                        <h5 style="color: transparent;
+            background: linear-gradient(#8B5CF6 50%,#A855F7 20%,#EC4899 120%,#F97316 120%,#F59E0B,#F87171);
+            -webkit-background-clip: text;font-weight: bolder;">Section</h5> 
+                        <ul class="nav flex-column"> 
+                            <li class="nav-item mb-2"><a href="#" class="nav-link p-0 ">Home</a></li> 
+                            <li class="nav-item mb-2"><a href="#features" class="nav-link p-0 ">Features</a></li>
+                             <li class="nav-item mb-2"><a href="#info" class="nav-link p-0 ">Info</a></li> 
+                             
+                             <li class="nav-item mb-2"><a href="#" class="nav-link p-0 ">About</a></li> 
+                            </ul> 
+                        </div> 
+                        
+                    </footer>
+                    <div class="d-flex flex-column flex-sm-row justify-content-between py-4 my-4 border-top"> 
+                        <p style="color: #0d6efd;">© 2025 Company, Inc. All rights reserved.</p> 
+                        <ul class="list-unstyled d-flex"> 
+                            <li class="ms-3">
+                                <a class="link-body-emphasis" href="#" aria-label="Instagram" style="color: #0d6efd;">
+                                    <svg class="bi" width="24" height="24">
+                                        <use xlink:href="#instagram"></use></svg></a></li> 
+                                        <li class="ms-3"><a class="link-body-emphasis" href="#" aria-label="Facebook" style="text-align: center;color: transparent;
+            background: linear-gradient(#8B5CF6 50%,#A855F7 20%,#EC4899 120%,#F97316 120%,#F59E0B,#F87171);
+            -webkit-background-clip: text;font-weight: bolder;">
+                                            <svg class="bi" width="24" height="24" aria-hidden="true">
+                                                <use xlink:href="#facebook">                                          
+                                                </use>
+                                            </svg>
+                                        </a>
+                                    </li> 
+                                </ul> 
+                                <a href="https://www.facebook.com/profile.php?id=61566412808722">facebook</a>
+                                <a href="https://www.instagram.com/marutiharish/">instagram</a>
+                                <a href="https://www.linkedin.com/in/kurra-harishsai-66570620b/">Linkedin</a>
+                            </div>
+
+    </section>
+
+    
+        
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+</body>
+</html>
